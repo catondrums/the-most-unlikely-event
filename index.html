@@ -1,1 +1,208 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="An astronomical anomaly has been detected. The investigation begins here.">
+    <title>THE MOST UNLIKELY EVENT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="terminal-container">
+        <header>
+            <p class="facility-name">✦ RESEARCH FACILITY // SYSTEM 01 ✦</p>
+            <h1>THE MOST UNLIKELY EVENT</h1>
+        </header>
+
+        <nav class="accessibility-controls" aria-label="Accessibility and speech controls">
+
+    <p>TEXT-TO-SPEECH</p>
+
+    <label for="voice-select">VOICE:</label>
+
+<select id="voice-select">
+    <option value="">Loading voices...</option>
+</select>
+
+<button
+    type="button"
+    id="hover-reading-toggle"
+    aria-pressed="false"
+>
+    ENABLE HOVER READING
+</button>
+
+    <button type="button" id="speak-button">
+        READ CURRENT CONTENT
+    </button>
+
+    <button type="button" id="pause-speech">
+        PAUSE
+    </button>
+
+    <button type="button" id="resume-speech">
+        RESUME
+    </button>
+
+    <button type="button" id="stop-speech">
+        STOP
+    </button>
+
+</nav>
+
+        <section
+            class="terminal"
+            aria-label="Research facility terminal"
+        >
+
+<svg
+    class="screen-crack"
+    viewBox="0 0 850 400"
+    preserveAspectRatio="none"
+    aria-hidden="true"
+>
+    <path
+        d="M 590 0 L 570 65 L 600 95 L 550 135 L 580 175 L 520 215 L 545 260 L 500 320"
+        fill="none"
+        stroke="#a8bdc9"
+        stroke-width="1.5"
+        opacity="0.55"
+    />
+    <path
+        d="M 570 65 L 515 45 L 480 5 M 550 135 L 490 125 L 455 95 M 580 175 L 630 190 L 665 230 M 545 260 L 600 285 L 625 330"
+        fill="none"
+        stroke="#a8bdc9"
+        stroke-width="1"
+        opacity="0.4"
+    />
+</svg>
+
+            <div
+                id="terminal-output"
+                role="log"
+                aria-live="polite"
+                aria-relevant="additions"
+            >
+                <p>INITIALIZING SYSTEM...</p>
+            </div>
+
+            <form id="terminal-form">
+                <label for="command-input">
+                    investigator@cosmos:~$
+                </label>
+
+                <input
+                    type="text"
+                    id="command-input"
+                    autocomplete="off"
+                    spellcheck="false"
+                    aria-label="Enter a terminal command"
+                >
+
+                <button type="submit">ENTER</button>
+            </form>
+
+
+<details class="music-player">
+    <summary>♫ MUSIC ARCHIVE</summary>
+
+    <p>RESEARCH FACILITY AUDIO ARCHIVE</p>
+    <p>Selected recording: UNKNOWN</p>
+
+    <audio controls preload="none">
+        <source
+            src="assets/sounds/Kino_-_Viktor_Coj15_Gruppa_krovi_(mp3.pm).mp3"
+            type="audio/mpeg"
+        >
+        Your browser does not support audio playback.
+    </audio>
+</details>
+
+<section class="sirius-area" aria-label="Research assistant">
+
+    <img
+        id="sirius-sprite"
+        src="assets/mascot/sirius/sirius-rest.png"
+        alt="Sirius Black-Cat, resting."
+    >
+
+   <div
+    class="speech-bubble"
+    id="sirius-dialogue"
+    aria-live="polite"
+    aria-atomic="true"
+    hidden
+>
+    <p id="sirius-text" data-speak=""></p>
+
+    <button id="sirius-continue" type="button">
+        Continue
+    </button>
+</div>
+</section>
+<section id="researcher-archive" class="researcher-archive" hidden>
+    <div class="archive-header">
+        <p data-speak="Recovered personal archive">
+    RECOVERED PERSONAL ARCHIVE
+</p>
+        <p id="archive-fragment-number">FRAGMENT 001 / 003</p>
+    </div>
+
+    <div class="archive-content">
+        <pre id="archive-text" data-speak=""></pre>
+    </div>
+
+    <button id="archive-continue" type="button" data-speak="Continue to the next archive fragment">
+    CONTINUE
+</button>
+
+</section>
+
+<section id="confession-screen" hidden>
+    <div class="confession-content">
+
+        <p class="confession-label" data-speak="Final message from the researcher">
+            FINAL MESSAGE FROM THE RESEARCHER
+        </p>
+
+        <h1 data-speak="One Last Question">
+            One Last Question...
+        </h1>
+
+        <p class="confession-message" data-speak="After all this investigation, I have one final hypothesis. I think you and I might have a good time together. Would you like to go out with me?">
+            After all this investigation,
+            I have one final hypothesis.
+
+            I think you and I might have a good time together.
+
+            Would you like to go out with me?
+        </p>
+
+        <div class="confession-buttons">
+            <button id="accept-confession" data-speak="I'd like to test this hypothesis">
+                I'D LIKE TO TEST THIS HYPOTHOSIS!
+            </button>
+
+            <button id="think-confession" data-speak="I need some time to think">
+                I NEED SOME TIME TO THINK
+            </button>
+        </div>
+
+        <p class="confession-footer" data-speak="The Researcher">
+            — THE RESEARCHER
+        </p>
+
+    </div>
+</section>
+
+        </section>
+
+        <p class="footer">ALL SYSTEMS ARE SUBJECT TO INVESTIGATION. AND STUFF.</p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
